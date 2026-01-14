@@ -1,7 +1,7 @@
 # -A-Quantum-Like-Interpretation-of-Tensor-Flow-Computation-Based-on-Discrete-Probability-States
 A Quantum-Like treatments of....
 
-以下の内容は全然ダメなので無視してください 書き直します 後で
+以下の内容は全然ダメなので無視してください 書き直します 全然ダメだよ AI はね 使えないことが分かったAIににまとめさせることはできないんだよ
 
 # デンソルフロー計算の量子論的解釈とその考察
 
